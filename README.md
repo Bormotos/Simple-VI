@@ -11,7 +11,12 @@
 </p>
 
 <img width="1024" height="900" alt="image" src="https://github.com/user-attachments/assets/60df6c2d-f0c7-4b7e-8579-162b269925d2" />
-
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/6853bf6b-0ee5-4bea-aa19-2f166af46e40"><img width="24.5%" alt="Simple VI" src="https://github.com/user-attachments/assets/6853bf6b-0ee5-4bea-aa19-2f166af46e40" /></a>
+  <a href="https://github.com/user-attachments/assets/38663159-6846-4a63-9f12-ef9fe59406fa"><img width="24.5%" alt="Simple VI" src="https://github.com/user-attachments/assets/38663159-6846-4a63-9f12-ef9fe59406fa" /></a>
+  <a href="https://github.com/user-attachments/assets/347697f9-42de-4946-ad8b-e016ab6a16df"><img width="24.5%" alt="Simple VI" src="https://github.com/user-attachments/assets/347697f9-42de-4946-ad8b-e016ab6a16df" /></a>
+  <a href="https://github.com/user-attachments/assets/e0651132-f4b0-416a-bc77-d367f86b6a28"><img width="24.5%" alt="Simple VI" src="https://github.com/user-attachments/assets/e0651132-f4b0-416a-bc77-d367f86b6a28" /></a>
+</p>
 ## Why Simple VI
 
 - **No guides, no console.** Git, Rust, Visual Studio Build Tools and Windows SDK are installed by the launcher itself.
