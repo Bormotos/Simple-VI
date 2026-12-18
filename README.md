@@ -4,9 +4,11 @@
 
 **One launcher for every GTA VI PC project.** CNF/Larp, VODKA, Clancy, Mothercore, Funk, Gimzzy, Darner, larp-amd - pick one, the launcher builds it, you play.
 
-[![Download](https://img.shields.io/github/v/release/Bormotos/Simple-VI?label=download&style=for-the-badge&color=ff3e9a)](../../releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Bormotos/Simple-VI/total?style=for-the-badge)](../../releases)
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-support-ff5e5b?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/bormotos)
+<p align="center">
+  <a href="https://github.com/Bormotos/Simple-VI/releases/latest"><img src="https://img.shields.io/github/v/release/Bormotos/Simple-VI?label=download&style=for-the-badge&color=ff3e9a" alt="Download"></a>
+  <a href="https://github.com/Bormotos/Simple-VI/releases"><img src="https://img.shields.io/github/downloads/Bormotos/Simple-VI/total?style=for-the-badge" alt="Downloads"></a>
+  <a href="https://ko-fi.com/bormotos"><img src="https://img.shields.io/badge/Ko--fi-support-ff5e5b?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"></a>
+</p>
 
 <img width="1024" height="900" alt="image" src="https://github.com/user-attachments/assets/60df6c2d-f0c7-4b7e-8579-162b269925d2" />
 
